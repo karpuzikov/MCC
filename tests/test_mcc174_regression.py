@@ -24,7 +24,7 @@ class MCC174Regression(unittest.TestCase):
     def test_ep_column_cannot_be_overridden_by_anthology_guess(self):
         node = {
             "id": 1, "name": "[2000] BT - Extended Movement (EP) [0 6700 39957 2 6] CD",
-            "path": "C:/Music/[2000] BT - Extended Movement (EP) [0 6700 39957 2 6] CD",
+            "path": "C:/Library/[2000] BT - Extended Movement (EP) [0 6700 39957 2 6] CD",
             "releaseType": "anthology", "albumTitles": ["Extended Movement"],
         }
         mcc._assign_release_map_display_groups([node])

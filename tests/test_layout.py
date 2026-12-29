@@ -35,7 +35,7 @@ def _track(i, title, disc=1, number=None, remix=False, unique=False, gem=False):
 
 
 def map_fixture():
-    red, rut, dz = "C:\\Music\\Artist\\RED\\", "C:\\Music\\Artist\\web\\Artist\\", "C:\\Music\\Artist\\Deemix\\"
+    red, rut, dz = "C:\\Library\\Artist\\RED\\", "C:\\Library\\Artist\\web\\Artist\\", "C:\\Library\\Artist\\Deemix\\"
     rows = [
         ("album", "Emotional Technology", red + "BT - Emotional Technology (2003) {Black Hole CD 42} [Collector's Edition 2007] [FLAC]", "recycle", "REPLACE", "retained"),
         ("album", "Emotional Technology", rut + "[2003] BT - Emotional Technology [0 6700 30344 2 5] CD", "existing", "REMOVE", "duplicate"),
@@ -73,13 +73,13 @@ def map_fixture():
 
 
 MAIN_STATE = {
-    "folders": [{"path": "C:\\Music\\Artist\\web\\Artist", "star": True}, {"path": "C:\\Music\\Artist\\RED", "star": False},
-                {"path": "C:\\Music\\Artist\\Deemix", "star": False}],
+    "folders": [{"path": "C:\\Library\\Artist\\web\\Artist", "star": True}, {"path": "C:\\Library\\Artist\\RED", "star": False},
+                {"path": "C:\\Library\\Artist\\Deemix", "star": False}],
     "saveRemixes": True, "saveLive": False, "logging": False, "ioWorkers": "auto", "uiSizePercent": 100,
     "status": "Done", "progressPct": 100, "mapAvailable": True, "running": False,
     "activity": ["06:48  Done  23 releases · 21 changes",
                  "06:31  Match  Emotional Technology [0 6700 30344 2 5] CD ↔ [BHCD42] 2CD Collector's Edition"]
-    + ["01:%02d  Scanned 190 releases in C:\\Music\\Artist\\Deemix" % i for i in range(60)],
+    + ["01:%02d  Scanned 190 releases in C:\\Library\\Artist\\Deemix" % i for i in range(60)],
 }
 
 LAYOUT_PROBE = r"""async () => {
